@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>123 NE 2nd Ave | Clara City Rental Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Nav -->
+    <header class="navbar">
+        <div class="nav-container">
+            <span class="logo">Lucilo Properties</span>
+            <a href="#apply" class="btn btn-primary nav-btn">Apply Now</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background-image: linear-gradient(rgba(18, 40, 59, 0.65), rgba(18, 40, 59, 0.75)), url('images/00-hero-front.jpg');">
+        <div class="hero-content">
+            <span class="status-badge">Available January 1, 2027</span>
+            <h1>123 NE 2nd Ave</h1>
+            <p class="subtitle">Clara City, MN 56222</p>
+            <div class="hero-price">
+                <span class="price">$1,200</span><span class="period">/ month</span>
+            </div>
+            <div class="hero-cta">
+                <a href="#apply" class="btn btn-accent">Apply Online via RentRedi</a>
+                <a href="#gallery" class="btn btn-outline">View Photo Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats Bar -->
+    <section class="quick-stats">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-num">3</span>
+                <span class="stat-label">Bedrooms</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-num">1</span>
+                <span class="stat-label">Bathroom</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-num">~2,000</span>
+                <span class="stat-label">Sq. Footage</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-num">Garage</span>
+                <span class="stat-label">Detached + Driveway</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Description & Features -->
+    <main class="container">
+        <div class="main-layout">
+            <!-- Left Column: Details -->
+            <div class="details-column">
+                <section class="section">
+                    <h2>About This Home</h2>
+                    <p>Welcome home to this spacious and comfortable 3-bedroom, 1-bathroom single-family home located in a quiet, peaceful neighborhood in Clara City, Minnesota.</p>
+                    <p>Featuring an expansive layout with bright natural light, a functional kitchen with generous cabinet space, full-sized bedrooms, and dedicated storage. Enjoy the privacy of a large yard and a detached garage—essential for cold winter mornings.</p>
+                </section>
+
+                <section class="section">
+                    <h2>Key Amenities</h2>
+                    <ul class="amenities-grid">
+                        <li>Detached Garage & Off-Street Parking</li>
+                        <li>In-Unit Washer & Dryer</li>
+                        <li>Full Kitchen Suite (Refrigerator & Oven)</li>
+                        <li>Spacious Private Yard</li>
+                        <li>Central / Forced Air Heating</li>
+                        <li>Pet-Friendly (Cats/Dogs upon approval)</li>
+                        <li>Digital Tenant App for Rent & Maintenance</li>
+                    </ul>
+                </section>
+
+                <!-- Photo Gallery -->
+                <section id="gallery" class="section">
+                    <h2>Photo Gallery</h2>
+                    <div class="gallery-grid">
+                        <div class="gallery-item hero-item">
+                            <img src="images/00-hero-front.jpg" alt="Exterior Front View" loading="lazy">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/01-living-room.jpg" alt="Living Room" loading="lazy">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/02-kitchen.jpg" alt="Kitchen" loading="lazy">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/03-dining.jpg" alt="Dining Area" loading="lazy">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/04-bath.jpg" alt="Bathroom" loading="lazy">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/05-bedroom-1.jpg" alt="Bedroom" loading="lazy">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/06-bedroom-2.jpg" alt="Bedroom 2" loading="lazy">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/07-yard.jpg" alt="Backyard" loading="lazy">
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column: Sidebar / Application Box -->
+            <aside class="sidebar-column">
+                <div class="card sticky-card" id="apply">
+                    <h3>Lease Details & Requirements</h3>
+                    <div class="lease-summary">
+                        <div class="lease-row">
+                            <span>Monthly Rent:</span>
+                            <strong>$1,200.00</strong>
+                        </div>
+                        <div class="lease-row">
+                            <span>Security Deposit:</span>
+                            <strong>$1,200.00</strong>
+                        </div>
+                        <div class="lease-row">
+                            <span>Available Date:</span>
+                            <strong>January 1, 2027</strong>
+                        </div>
+                        <div class="lease-row">
+                            <span>Lease Term:</span>
+                            <strong>12 Months</strong>
+                        </div>
+                    </div>
+
+                    <div class="requirements">
+                        <h4>Application Criteria:</h4>
+                        <ul>
+                            <li>Household gross income must be 3x monthly rent (~$3,600/mo).</li>
+                            <li>Clean rental history with no prior evictions.</li>
+                            <li>Background check & credit review required.</li>
+                            <li>$35 application fee per adult (processed by TransUnion).</li>
+                        </ul>
+                    </div>
+
+                    <!-- Direct RentRedi Apply Button -->
+                    <a href="https://tenant.rentredi.com" target="_blank" class="btn btn-accent btn-full">
+                        Submit Application via RentRedi
+                    </a>
+                    <p class="micro-text">Fast & secure online screening powered by TransUnion.</p>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Lucilo LLC. All rights reserved.</p>
+            <p>Managed professionally in Clara City & Willmar, MN.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
